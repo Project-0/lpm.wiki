@@ -1,1 +1,3 @@
-Welcome to the lpm wiki!
+# Table of Contents
+
+*  [Getting Started](Getting Started)
